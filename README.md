@@ -1,83 +1,72 @@
 # Java Projects by Joe Habre
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GUI-Swing-007396?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge"/>
+</p>
+
 ![Build](https://github.com/Joeehabre/Java-Projects/actions/workflows/build.yml/badge.svg)
 
-Welcome to my collection of Java projects, a showcase of my Computer Science journey at AUB and my passion for building clean, functional, and interactive software.  
-These projects explore core programming concepts like **object-oriented design, file handling, GUI development, CLI tools, and problem-solving**.  
-
-Each application is written with **readability, modularity, and future expansion** in mind.
+A collection of **Java 17** CLI and desktop applications by **Joe Habre (AUB)**.  
+Each project is self-contained and covers a different area of Java: object-oriented design, CSV/file persistence, collections, and Swing GUI programming.
 
 ---
 
-## Featured Projects
+## Projects
 
-### [Study Planner](./study-planner)
-A command-line planner for organising study tasks.  
-Features include task priorities, due dates, tags, filters, sorting, stats, and CSV import/export with autosave.  
-Overdue tasks are highlighted in red, and all output is ANSI-colored for readability.  
-**Concepts:** OOP, Enums, File I/O (CSV), Data Persistence, CLI UX, Modular Design
-
----
-
-### [Bank Account System](./bank-account)
-A command-line banking simulation supporting multiple accounts with full transaction history.  
-Create accounts, deposit, withdraw, transfer between accounts, and review a timestamped log of every transaction. Data persists across sessions.  
-**Concepts:** OOP, Encapsulation, File Persistence, Collections, Input Validation
+| Folder | Description | Key Concepts |
+|---|---|---|
+| [`study-planner/`](./study-planner) | CLI study planner with priorities, due dates, tags, filtering, stats, and CSV import/export | Multi-class OOP, enums, CSV persistence, ANSI output |
+| [`snake-game/`](./snake-game) | Desktop Snake built with Java Swing: live high score, pause overlay, and WASD / arrow controls | Swing, `Graphics2D`, timers, key events, collision logic |
+| [`bank-account/`](./bank-account) | Multi-account CLI banking simulator with transfers and a persistent timestamped transaction log | Encapsulation, file persistence, input validation |
+| [`expense-tracker/`](./expense-tracker) | Personal expense logger with category and month/year filtering, summaries, and escaped CSV storage | Stream API, collections, date filtering, CSV I/O |
+| [`calculator/`](./calculator) | CLI calculator with `ans` chaining, `sqrt`, extended operations, and session history | `Deque`, exception handling, expression loop |
+| [`todo-list/`](./todo-list) | Text-file-backed task manager with `[x]` / `[]` completion toggles and progress counter | `ArrayList`, file I/O, state persistence |
 
 ---
 
-### [Calculator](./calculator)
-A CLI calculator with calculation history, result chaining, and extended operations.  
-Type `ans` to reuse the last result, `sqrt` for square roots, `h` to view history, and chain multiple calculations in one session.  
-**Concepts:** Control Flow, Exception Handling, Deque, Method Structure
+## Quick Start
 
----
+**Requirements:** JDK 17+
 
-### [To-Do List](./todo-list)
-A text-file-backed task manager with full task lifecycle support.  
-Add, edit, remove, and toggle tasks done/undone with `[x]` / `[]` display. Clear all completed tasks at once. Progress counter shown at all times.  
-**Concepts:** File I/O, ArrayLists, Input Handling, State Persistence
+```bash
+git clone https://github.com/Joeehabre/Java-Projects.git
+cd Java-Projects
+```
 
----
+Compile and run any project directly:
 
-### [Snake Game](./snake-game)
-The classic Snake game rebuilt with **Java Swing** and polished visuals.  
-Features a live high score, gradient snake rendering, a PAUSED overlay, food that never spawns on the snake, WASD + arrow key controls, and a game-over screen showing your score and best.  
-**Concepts:** Java GUI (Swing), Timers, Event Handling, Collision Logic, Graphics2D
+```bash
+# Study Planner
+cd study-planner && javac *.java && java Main
 
----
+# Snake Game (Swing GUI)
+cd snake-game && javac SnakeGame.java GamePanel.java && java SnakeGame
 
-### [Expense Tracker](./expense-tracker)
-A terminal-based expense tracker for logging and analyzing personal spending.  
-Add, delete, and filter expenses by category (partial match) or month/year. View category summaries with a grand total. All data is saved to CSV with proper escaping.  
-**Concepts:** File I/O (CSV), OOP, Stream API, Collections, Date Filtering
+# Bank Account System
+cd bank-account && javac BankAccount.java && java BankAccount
 
----
+# Expense Tracker
+cd expense-tracker && javac ExpenseTracker.java && java ExpenseTracker
 
-## Upcoming Projects
+# Calculator
+cd calculator && javac Calculator.java && java Calculator
 
-- **Advanced Task Manager**: With priorities, deadlines, and JSON data
-- **Weather App**: Real-time weather using API + HTTP requests
-- **Chat App**: Local client-server messaging over sockets
-- **Tic Tac Toe (GUI)**: PvP and AI using Minimax algorithm
-- **Portfolio Tracker**: Track savings, income, and investment returns
-
----
-
-## License
-
-This repository is licensed under the [MIT License](./LICENSE).  
-You are free to explore, use, and modify any of these projects.
+# To-Do List
+cd todo-list && javac TodoApp.java && java TodoApp
+```
 
 ---
 
 ## Contact
 
 **Joe Habre**  
-[joehabre48@gmail.com](mailto:joehabre48@gmail.com)  
-[LinkedIn](https://www.linkedin.com/in/joe-habre-228557330)  
-[Instagram](https://www.instagram.com/joeehabre)
+[joehabre48@gmail.com](mailto:joehabre48@gmail.com) · [LinkedIn](https://www.linkedin.com/in/joe-habre/) · [Instagram](https://www.instagram.com/joeehabre)
 
 ---
 
-> _"Code isn't just syntax, it's your thinking made executable."_
+## License
+
+[MIT](./LICENSE)
